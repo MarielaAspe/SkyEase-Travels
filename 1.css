@@ -1,0 +1,84 @@
+* {
+	margin:0;
+	padding: 0;
+}
+html {
+	scroll-behavior: smooth;
+}
+body {
+    margin:0;
+    font-family: Montserrat;
+	background-color: #ADD8E6;
+}
+table td{
+	border: none;
+}
+td {
+	padding: 25px 20px 10px; 
+  
+}
+.flight{
+	background-color: rgba(255, 255, 255, );
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+}
+.input-wrapper {
+	position: relative;
+	float: left;
+ 
+}
+.input-overlay {
+    position: absolute;
+    top: 0;
+    left: 10px; 
+    color: #999;
+    pointer-events: none;
+	margin-top: 5px;
+	margin-left: 5px;
+}
+input[type="text"] {
+	width: 250px;
+	height: 45px;
+    padding: 20px 10px 10px;
+	border: none;
+	border-radius: 4px;
+	padding-bottom: 2px;
+}
+input[type="date"] {
+	width: 250px;
+	height: 45px;
+    padding: 20px 10px 10px;
+	margin-left: 10px;
+	border: none;
+	border-radius: 1px;
+	padding-bottom: 2px;
+}
+.book {
+	width: 200px;
+	margin-left: 30px;
+	height: 45px;
+	border: none;
+	border-radius: 4px;
+}
+.hays {
+	background-color: rgba(255,255,255, 0.3);
+	 
+}
+.top {
+	position: relative;
+	float: left;
+}
+
+select {
+	background: none;
+	border: none;
+
+}
+img {
+	border-radius: 20px;
+	height: 15px;
+	width: 15px;
+	margin-right: 10px;
+}

@@ -1,0 +1,134 @@
+<html>
+	<head>
+		<title>Travel Info and Payment</title>
+		
+		 <script src="midindex.js" defer></script>
+		 <link rel="stylesheet" href="payment-itinerary.css">
+		 	<link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+	</head>
+	
+	<body>
+	<div class="paymentform">
+		<form id="userInfoForm" action="itinerary.html" method="get">
+				<table>
+				<th>
+					<td><h1>Flight Guest Application</h1></td>
+				<th>
+				<tr>
+					<td>Title
+						<select name="title" id="ttl">
+							  <option value="Mr">Mr.</option>
+							  <option value="Mrs">Mrs.</option>
+							  <option value="Ms">Ms.</option>
+						</select>
+					</td>
+					<td>First Name <input type="text" placeholder="Enter first name" id="fname">
+						Last Name <input type="text" placeholder="Enter last name" id="lname" required >
+					</td>
+
+					<td>Birthdate <input type="date" placeholder="dd/mm/yyyy" id="bday"></td>
+				</tr>
+		
+				<tr>
+					<td colspan="3">
+						<fieldset>
+							<legend>Contact Information</legend>
+					
+							<label for="cc">Country Code</label>
+							
+								
+									<select name="country_code" id="cc">
+										<option value="PER">51 - PER</option>
+										<option value="PHL">63 - PHL</option>
+										<option value="Ms">64 - PCN</option>
+									</select>
+					
+							<label for="pn">Phone Number</label>	
+							<input type="tel" id="pn">
+							
+						</fieldset>	
+					</td>
+				</tr>
+				
+				<tr>
+					<td>Travel Information: </td>
+				</tr>
+				
+				<tr>	
+					<td>
+					<p>Place Origin: <span id="displayPlaceOrigin"></span></p>
+					</td>
+					<td>
+					<p>Destination: <span id="displayDestination"></span></p>
+					</td>
+					<td>
+					<p>Departure Date: <span id="displayDeparture"></span></p>
+					
+						<label for="pass">No. of Passenger</label>
+						<input type="number" id="pass" name="passenger" min="1" max="10">
+					</td>
+				</tr>
+	
+				<tr>
+					<td>
+						<fieldset>
+						<legend>Check Bag / Luggage</legend>
+							<input type="radio" id="10kg" name="luggage" value="10kg" />
+							<label for="10kg">10kg</label>
+							
+							<input type="radio" id="20kg" name="luggage" value="20kg" />
+							<label for="20kg">20kg</label>
+							
+							<input type="radio" id="40kg" name="luggage" value="40kg" />
+							<label for="40kg">40kg</label>
+						</fieldset>
+					</td>
+					
+					<td colspan="2">
+						<fieldset>
+						<legend>Select Cabins</legend>
+							<input type="radio" id="suites" name="cabin" value="Suites" />
+							<label for="suites">Suites</label>
+							
+							<input type="radio" id="fclass" name="cabin" value="First class" />
+							<label for="fclass">First Class</label>
+							
+							<input type="radio" id="economy" name="cabin" value="Economy" />
+							<label for="economy">Economy</label>
+							
+							<input type="radio" id="pEconomy" name="cabin" value="Premium Economy" />
+							<label for="pEconomy">Premium Economy</label>
+						</fieldset>
+					</td>
+				</tr>
+				
+				<tr>
+					<td colspan="3">
+						<fieldset>
+							<legend>Accepted Forms of Payment</legend>
+								<input type="radio" id="10kg" name="payment" value="Travel Fund" />
+								<label for="travelFund">Travel Funds</label>
+								
+								<input type="radio" id="card" name="payment" value="Credit / Debit Card" />
+								<label for="card">Credit / Debit Card</label>
+								
+								<input type="radio" id="ewallet" name="payment" value="e- wallet" />
+								<label for="ewallet">e - Wallet</label>
+								
+								<input type="radio" id="paycenter" name="payment" value="Pay Center" />
+								<label for="paycenter">Payment Centers</label>
+						</fieldset>
+					</td>
+				</tr>
+				
+				
+				<tr>
+					<td colspan="4"><button type="submit" form="userInfoForm" value="Submit" class="subBtn">Submit</button></td>
+				</tr>
+			</table>
+		</form>
+	</div>
+
+	</body>
+</html>
+

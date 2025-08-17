@@ -1,0 +1,148 @@
+<html>
+<head>
+	<title>SkyEase Travels</title>
+	<link rel="stylesheet" href="midindex.css">
+	<link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+	
+  <script src="midindex.js" defer></script>
+</head>
+<body>
+			<nav>
+				<img class="lg" src="images/Logo.png"><h1>SkyEase</br>Travels</h1>
+
+					<ul>
+						<li><a class="active"href="#home">Home</a></li>
+						<li><a href="#gallery">About Us</a></li>
+						<li><a href="#aboutus">Travels & Offers</a></li>
+			
+					</ul>
+					<a href="history.html#signup" id="btnhistory">Log In</a>
+			</nav>
+		<div id="home">
+			<div class="hmcontent">
+				<h1>Soaring Above and Beyond.</h1>
+				<p>Explore the world, connect with people,
+					and reach new heights as you experience the
+					magic of flight. </br>With us, every takeoff is an 
+					adventure, every landing is a triumph, and 
+					every moment is a memory in</br> the making. Join 
+					us in the sky, where the extraordinary becomes
+					the everyday.
+				</p>
+					<div class="flight">
+						<form id="flightForm" action="payment.html" method="get">
+							<table>
+									<td class="hays">
+										<div class="top">
+											<span>Flights</span>
+										</div>	
+
+										</br>
+										</br>
+										<div class="input-wrapper">
+											
+											<div class="input-overlay"><img src="images/1.png"><span>From</span></div>
+											<input type="text" id="placeOrigin" name="placeOrigin" placeholder="Select Origin">
+										</div>
+										<div class="input-wrapper">
+											<div class="input-overlay"><img src="images/2.png"><span>To</span></div>
+											<input type="text" id="destination" class="input" name="destination" placeholder="Select Destination">
+										</div>
+										<div class="input-wrapper">
+											<div class="input-overlay"><img src="images/3.png"><span>Departure</span></div>
+											<input class="input" type="date" name="departure" id="departure">
+										</div>
+										<button class="book" onclick="submitForm()">Book Flight</button>
+									</td>
+								
+							</table>
+						</form>	
+					</div>
+			</div>
+		</div>
+		
+		<div id="gallery">
+			<div class="auimg">
+				<img src="images/abtUs.png" id="image">
+			</div>
+	
+		<div class="context">
+			<p class="text">
+				<h3>Our Commitment:</h3></br>
+				At the core of SkyEase Travels is a commitment to making your airport</br>
+				experience hassle-free and enjoyable. We recognize the importance of smooth </br>
+				logistics in travel, and we're here to ensure that every aspect of your airport </br>
+				booking is handled with precision and care.</br></br>
+
+				<h3>Why Choose SkyEase Travels?</h3></br>
+
+				- Comprehensive Services: From parking reservations to transportation bookings, we</br>
+				offer a comprehensive suite of services tailored to meet the diverse needs of modern</br>
+				travelers.</br></br>
+
+				- User-Friendly Platform: Navigating the complexities of airport logistics has never</br>
+				been easier. Our user-friendly platform allows you to effortlessly book and manage </br>
+				your airport arrangements with just a few clicks.</br></br>
+
+				- Secure and Reliable: Trust is paramount in travel. Our secure and reliable booking </br>
+				system ensures that your information is handled with the utmost confidentiality,</br>
+				giving you peace of mind throughout your journey.
+			</p>
+		
+		</div>
+		
+		<div class="green">
+			<h1 class="git">Get in touch with us</h1>
+			<div class="concticon">
+				<div class="icon" id="1">
+					<img src="images/email.png" class="imgicon">
+					<p><b class="b">Email Us </b></br>
+					
+					sky3aseTravel</br>@flights.com
+					</p>
+				</div>
+				
+				<div class="icon" id="2">
+					<img src="images/call.png" class="imgicon">
+					<p><b class="b">Call Us</b></br>
+					494-191-1424
+
+					</p>
+				</div>
+				
+				<div class="icon" id="3">
+					<img src="images/officeadd.png" class="imgicon">
+					<p><b class="b">Head Office</b></br>
+					718 Avila Station</br>
+					Anthonyberg,</br> WA 67359-1000
+</p>
+				</div>
+			</div>
+		</div>
+		</div>
+		
+		<div id="aboutus">
+			<div class="tag">
+						<h1>Summer Deals Promo</h1>
+					</div>
+			<div class="pookieBear">
+				
+					<div class="chck" id="iceBear"></div>
+					<div class="chck" id="grizzlyBear"></div>
+					<div class="chck" id="pandaBear"></div>
+			</div>
+		</div>
+	</body>
+	<script>
+		function addToHistory() {
+            const formData = new FormData(document.getElementById('flightForm'));
+            const serializedData = JSON.stringify(Object.fromEntries(formData));
+            localStorage.setItem('formData', serializedData);
+        }
+
+        function submitForm() {
+            addToHistory();
+            document.getElementById('flightForm').submit();
+        }															
+	</script>
+</html>

@@ -1,0 +1,123 @@
+* {
+	margin:0;
+	padding: 0;
+}
+html {
+	scroll-behavior: smooth;
+}
+body {
+    margin:0;
+    font-family: Montserrat;
+	height: 800px;
+	display: inline-block;
+	width: 100%;
+	background-image: url(images/bgPage1.png);
+	background-size: cover;
+}
+.paymentform {
+	margin-top: 200px;
+	margin-left: 250px;
+	
+}
+legend {
+	text-align: center;
+}
+h1 {
+	font-weight: 900;
+	font-size: 30px;
+	text-align: center;
+}
+.shessh {
+	text-align: center;
+}
+input {
+	text-align: center;
+	background: none;
+	outline: none;
+}
+form table{
+	padding: 40px;	
+	background:rgba(255,255,255, 0.85);
+	box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.subBtn {
+		display: inline-block;
+	align-items: center;
+	padding: 10px 20px;
+	border: 0;
+	outline: 0;
+	width: 100%;
+	margin-right: 20px;
+	background: #214D4D;
+	color: white;
+	font-weight: 900;
+	font-size: 15px;
+	cursor: pointer;
+	font-family: Montserrat;
+}
+button {
+	display: inline-block;
+	align-items: center;
+	padding: 10px 20px;
+	border: 0;
+	outline: 0;
+	width: 361px;
+	margin-right: 20px;
+	background: #214D4D;
+	color: white;
+	font-weight: 900;
+	font-size: 15px;
+	cursor: pointer;
+	font-family: Montserrat;
+}
+button:hover {
+	background-color:#6D6D6D;
+	color: #E8E8E8;
+}
+button:active {
+	position:relative;
+	top:1px;
+}
+td {
+	margin-top: 10px;
+}
+fieldset {
+	padding: 7px;
+}
+.container {
+	width: 70%;
+	background-color: white;
+	margin-top: 20px;
+	padding: 20px;
+	margin-left: 200px;
+}
+#paymentSucc {
+	margin-top: 100px;
+	
+	box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+#flightItinerary {
+	width: 50%;
+	margin-left: 350px;
+	box-shadow: rgba(17, 17, 26, 0.1) 0px 0px 16px;
+}
+h2 {
+	font-weight: 900;
+	font-size: 20px;
+	text-align: center;
+}
+.displaypay {
+	margin-bottom: 30px;
+}
+select {
+	background: none;
+}
+input[type="radio"] {
+  background: transparent;
+}
+.buttons {
+	width: 360px;
+}
+.btn {
+	display: flex;
+}

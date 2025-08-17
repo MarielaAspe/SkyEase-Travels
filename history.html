@@ -1,0 +1,141 @@
+<html>
+	<head>
+		<title>Booking History</title>
+			<link rel="stylesheet" href="history.css">
+			<link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+		
+	</head>
+	
+	<body>
+	<div class="sidenav">
+				<ul>
+					<li class="grn" id="grn1"><img id="pfp" src="images/pfp.png"></li>
+					<li class="grn" id="grn2"><h2>Guest User</h2></li>
+					<li><a href="midindex.html#gallery"><img src="images/company.png">About SkyEase</br> Travels</a></li>
+					<li><a href="history.html#signup"><img src="images/setting.png">Account Setting</a></li>
+					<li><a href="midindex.html#aboutus"><img src="images/Travel.png">Travels & Offers</a></li>
+					<li><a href="history.html#history"><img src="images/Booking.png">Booking History</a></li>
+					<li class="btp"><a id="anchor" href="midindex.html#home">Back To Page</a></li>
+				</ul>
+	</div>
+	
+	<div id="signup">
+		<div class="signupForm">
+			<div class="signupBtn">
+				<div id="activeBtn"></div>
+				<button type="button" class="btn" onclick="login()">Log in</button>
+				<button type="button" class="btn" onclick="signupform()">Sign Up</button>
+			</div>
+			
+			<form class="inputForm" id="login" action="midindex.html">
+				<input type="text" class="inputBox" placeholder="Enter User Name" required>
+				<input type="password" class="inputBox" placeholder="Enter Password" required>
+				<div><input type="checkbox" class="checkBox"><span>Remember Password</span></div>
+				
+				<button type="submit" class="submitBtn">Log In</button>
+			</form>
+			
+			<form class="inputForm" id="signupform" action="midindex.html">
+				<input type="text" class="inputBox" placeholder="Enter User Name" required>
+				<input type="email" class="inputBox" placeholder="Enter Email" required>
+				<input type="password" class="inputBox" placeholder="Enter Password" required>
+				<div><input type="checkbox" class="checkBox"><span>I agree to the terms & conditions</span></div>
+				
+				<button type="submit" class="submitBtn">Sign Up</button>
+			</form>
+			
+		</div>
+	</div>	
+		
+	<div id="history">
+		<div class="head">
+			<h1 id="white">Booking History</h1>
+		</div>
+		
+		<div class="section">
+			<div class="whitebox">
+				<div class="bullets">
+					<div class="whitebullets"></div>
+				</div>
+				
+				<div class="historyctn">
+					<p>Place Origin: Manila</p>
+					<p>Destination: Davao</p>		
+					<p>Departure Date: 12/04/2023</p>			
+				</div>
+			</div>
+		</div>
+		
+		<div class="section">
+			<div class="whitebox">
+				<div class="bullets">
+					<div class="whitebullets"></div>
+				</div>
+				
+				<div class="historyctn">
+					<p>Place Origin: Zamboanga</p>
+					<p>Destination: Butuan</p>		
+					<p>Departure Date: 12/04/2023</p>
+				</div>
+			</div>
+		</div>
+		<div class="section">
+			<div class="whitebox">
+				<div class="bullets">
+					<div class="whitebullets"></div>
+				</div>
+				
+				<div class="historyctn">
+					<p>Place Origin: Ozamiz</p>
+					<p>Destination: Cavite City</p>		
+					<p>Departure Date: 12/02/2023</p>
+				</div>
+			</div>
+		</div>	
+		<div class="section">
+			<div class="whitebox">
+				<div class="bullets">
+					<div class="whitebullets"></div>
+				</div>
+				
+				<div class="historyctn">
+					<p>Place Origin: Cauayan</p>
+					<p>Destination: Tacloban</p>		
+					<p>Departure Date: 12/02/2023</p>
+				</div>
+			</div>
+		</div>
+
+	</div>
+		<script>
+			var x = document.getElementById("login");
+			var y = document.getElementById("signupform");
+			var z = document.getElementById("activeBtn");
+
+			function signupform() {
+				x.style.left = "-500px";
+				y.style.left = "680px";
+				z.style.left = "160px";
+			}
+
+			function login() {
+				x.style.left = "670px";
+				y.style.left = "2000px";
+				z.style.left = "-0px";
+			}
+		</script>
+
+		<script>
+			const storedData = localStorage.getItem('formData');
+			if (storedData) {
+				const formData = JSON.parse(storedData);
+				
+		
+				document.getElementById('displayPlaceOrigin').textContent = formData.get('placeOrigin');
+				document.getElementById('displayDestination').textContent = formData.get('destination');
+				document.getElementById('displayDeparture').textContent = formData.get('departure');
+			}
+		</script>
+	</body>
+	
+</html>

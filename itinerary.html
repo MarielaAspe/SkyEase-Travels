@@ -1,0 +1,51 @@
+<html>
+<head>
+
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+    <title>Itinerary</title>
+		 <script src="midindex.js" defer></script>
+		 <link rel="stylesheet" href="payment-itinerary.css">
+		 	<link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+</head>
+<body>
+    <div class="container" id="paymentSucc">
+        <h1>Payment Successful</h1>
+        <p class="shessh">Thank You for Choosing </br>SkyEase Travels</p>
+    </div>
+ <div class="container" id="flightItinerary">
+        <h2>Travel Itinerary</h2>
+			<fieldset>
+				<legend>Personal Information</legend>
+					<p>Title: <span id="displayTitle"></span></p>
+					<p>First Name: <span id="displayFirstName"></span></p>
+					<p>Last Name: <span id="displayLastName"></span></p>
+					<p>Birthdate: <span id="displayBirthdate"></span></p>
+					<p>Phone Number: <span id="displayPhoneNumber"></span></p>
+			</fieldset>
+	
+			<fieldset>
+				<legend>Flight Details</legend>
+					<p>Place Origin: <span id="placeOrigin"></span></p>
+					<p>Destination: <span id="destination"></span></p>
+					<p>Departure Date: <span id="departure"></span></p>
+					<p>Number of Passengers: <span id="displayPassenger"></span></p>
+					<p>Check Bag / Luggage: <span id="displayCheckBag"></span></p>
+					<p>Cabin: <span id="displayCabin"></span></p>
+			</fieldset>
+	
+			<fieldset  class="displaypay">
+				<legend>Mode Of Payment</legend>
+					<p>Payment thru: <span id="displayPayment"></span></p>
+			</fieldset>
+			
+			<div class="btn">
+				<button type="submit" onClick="parent.location='midindex.html'" class="buttons">Back To Page</button>
+				<button type="submit" onClick="parent.location='history.html#history'" class="buttons">History</button>
+				
+			</div>
+	</div>
+       
+</body>
+</html>
